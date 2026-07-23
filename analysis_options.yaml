@@ -1,0 +1,27 @@
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  exclude:
+    - test/**
+  errors:
+    missing_required_param: error
+    invalid_null_aware_operator: error
+    invalid_assignment: error
+    argument_type_not_assignable: error
+    field_initializer_not_assignable: error
+    non_bool_operand: error
+    non_bool_negation_expression: error
+    non_bool_condition: error
+    list_element_type_not_assignable: error
+    return_of_invalid_type_from_closure: error
+    map_value_type_not_assignable: error
+
+linter:
+  rules:
+    prefer_single_quotes: false
+    lines_longer_than_80_chars: true
+    avoid_print: true
+    prefer_const_constructors: true
+    unnecessary_this: true
+    unnecessary_brace_in_string_interps: true
+    prefer_final_locals: true
